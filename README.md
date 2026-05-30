@@ -1,88 +1,70 @@
-# Adaptive-IQ-Assessment-System
-Features
-🔐 User Registration and Login Authentication
-👤 User Profile Management
-🧠 Adaptive IQ Question Generation
-📈 Dynamic Difficulty Adjustment
-🎯 Multiple Difficulty Levels (Easy, Medium, Hard)
-📊 Score Tracking and Performance Evaluation
-📋 Dashboard for Assessment Overview
-💾 MongoDB Database Integration
-🔄 RESTful API Communication
-⚡ Responsive User Interface
-📚 Question Management System
-🛠️ Tech Stack
-Frontend
-React.js
-React Router DOM
-Axios
-CSS
-Backend
-Node.js
-Express.js
-Database
-MongoDB
-Mongoose
-Tools & Technologies
-JavaScript (ES6+)
-REST APIs
-Git & GitHub
-npm
-📂 Project Structure
-adaptive-iq-assessment/
-│
-├── client/
-│   ├── public/
-│   ├── src/
-│   │   ├── pages/
-│   │   │   ├── Login.js
-│   │   │   ├── Dashboard.js
-│   │   │   ├── Game.js
-│   │   │   └── Profile.js
-│   │   │
-│   │   ├── components/
-│   │   ├── App.js
-│   │   └── index.js
-│   │
-│   └── package.json
-│
-├── server/
-│   ├── models/
-│   │   ├── User.js
-│   │   ├── Question.js
-│   │   └── GameSession.js
-│   │
-│   ├── routes/
-│   │   ├── auth.js
-│   │   ├── game.js
-│   │   ├── questions.js
-│   │   └── iq.js
-│   │
-│   ├── utils/
-│   ├── server.js
-│   └── package.json
-│
-└── README.md
-🎯 Project Objectives
-Develop an intelligent online IQ assessment platform.
-Provide adaptive testing based on user performance.
-Improve user engagement through dynamic difficulty levels.
-Store and analyze assessment results.
-Deliver a seamless full-stack web experience.
-⚙️ How the System Works
-Step 1: User Authentication
-Users register and create an account.
-Existing users can log in securely.
-Step 2: Start Assessment
-Users select an IQ assessment.
-Questions are generated and displayed.
-Step 3: Adaptive Testing
-Correct answers increase difficulty.
-Incorrect answers reduce or maintain difficulty.
-The assessment adapts to the user's skill level.
-Step 4: Score Evaluation
-Responses are evaluated.
-Scores are calculated automatically.
-Step 5: Result Storage
-Assessment results are stored in MongoDB.
-User performance can be viewed later.
+# Getting Started with Create React App
+
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+
+## Available Scripts
+
+In the project directory, you can run:
+
+### `npm start`
+
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
+
+### `npm test`
+
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+
+### `npm run build`
+
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
+
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
+
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+
+### `npm run eject`
+
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+
+## Learn More
+
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+
+To learn React, check out the [React documentation](https://reactjs.org/).
+
+### Code Splitting
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+
+### Analyzing the Bundle Size
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+### Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
